@@ -1,0 +1,25 @@
+{
+  "name": "aa1-implementacion-practica",
+  "version": "1.0.0",
+  "description": "Implementacion y prueba de busqueda binaria con Jest - UIDE",
+  "main": "src/binarySearch.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "keywords": [
+    "testing",
+    "jest",
+    "busqueda-binaria",
+    "uide"
+  ],
+  "author": "Jorge Perez Rodriguez",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "fast-check": "^4.8.0",
+    "jest": "^30.4.2"
+  }
+}
